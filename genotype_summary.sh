@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 ml load bcftools
 # File name VCF.gz
 VCF_FILE="FF68_CN_170ea.vcf.gz"
